@@ -1,112 +1,65 @@
 
-<h1 align="center">Malaika Aiman</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Frontend Developer | Software Engineering Student</strong>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10152F,50:30245F,100:6551A6&height=180&section=header&text=MALAIKA%20AIMAN&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20FRONTEND%20DEVELOPMENT&descSize=13&descAlignY=60&descColor=D8CCF5&animation=fadeIn" width="100%" />
 
-<p align="center">
-  Building responsive web interfaces with a focus on structure, usability and functionality.
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=B49AE8&center=true&vCenter=true&width=500&lines=Building+for+the+web.;Learning+by+creating.;Turning+ideas+into+interfaces." alt="Typing SVG" />
 
-<p align="center">
-  <a href="https://malaika-aiman.vercel.app/">Portfolio</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/malaika-aiman/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/malaika-aiman">GitHub</a>
-</p>
+<br/>
+
+<a href="https://malaika-aiman.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-30245F?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/malaika-aiman/">
+<img src="https://img.shields.io/badge/LINKEDIN-10152F?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
-## About
+### `01 / ABOUT`
 
-I'm a Software Engineering student at Virtual University, Pakistan, focused on frontend development and practical software projects.
+Software Engineering student at Virtual University, Pakistan, with an interest in frontend development and building practical web applications.
 
-I work primarily with HTML, CSS and JavaScript, building responsive websites and exploring interactive user experiences.
+I enjoy turning ideas into responsive interfaces, exploring new technologies, and improving my skills through hands-on projects.
 
-Currently improving my JavaScript skills, strengthening programming fundamentals and developing a broader understanding of software engineering.
+### `02 / TECHNOLOGIES`
 
-## Technical Skills
+**Frontend**
 
-**Frontend Development**
-
-HTML5 · CSS3 · JavaScript
+![HTML5](https://img.shields.io/badge/HTML5-171B35?style=flat-square&logo=html5&logoColor=E76F51)
+![CSS3](https://img.shields.io/badge/CSS3-171B35?style=flat-square&logo=css3&logoColor=4D9DE0)
+![JavaScript](https://img.shields.io/badge/JavaScript-171B35?style=flat-square&logo=javascript&logoColor=F7DF1E)
 
 **Programming**
 
-C++ · Object-Oriented Programming
+![C++](https://img.shields.io/badge/C++-30245F?style=flat-square&logo=cplusplus&logoColor=white)
 
-**Development Tools**
+**Tools**
 
-Git · GitHub
+![Git](https://img.shields.io/badge/Git-171B35?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-171B35?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-171B35?style=flat-square&logo=visualstudiocode&logoColor=38BDF8)
+![Canva](https://img.shields.io/badge/Canva-30245F?style=flat-square&logo=canva&logoColor=white)
 
-**Additional Interests**
+### `03 / CURRENT FOCUS`
 
-UI Design · Graphic Design · Software Development
+- Strengthening JavaScript fundamentals
+- Developing responsive web applications
+- Improving programming and problem-solving skills
+- Exploring software engineering concepts
 
-## Featured Projects
+### `04 / INTERESTS`
 
-### 01. Nestore — Real Estate Website
-
-A real estate website featuring structured property listings and a focused browsing experience.
-
-- Responsive interface
-- Property presentation
-- Organized page layout
-
-`HTML` `CSS` `JavaScript`
-
-[Live Demo](https://malaika-aiman.github.io/web-development-projects/07-RealEstate/nestore.html) · [Source Code](https://github.com/malaika-aiman/web-development-projects/tree/main/07-RealEstate)
+UI Design · Web Development · Graphic Design · Creative Problem Solving
 
 ---
 
-### 02. BlushUp — Beauty Studio Website
+<div align="center">
 
-A beauty studio website designed around service presentation, gallery sections and a consistent visual identity.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:10152F,50:30245F,100:6551A6&height=3&section=footer" width="100%" />
 
-- Service-focused interface
-- Gallery presentation
-- Responsive layouts
+<sub>BUILD · LEARN · IMPROVE</sub>
 
-`HTML` `CSS` `JavaScript`
-
-[Live Demo](https://malaika-aiman.github.io/web-development-projects/09-BlushUp/index.html) · [Source Code](https://github.com/malaika-aiman/web-development-projects/tree/main/09-BlushUp)
-
----
-
-### 03. Brew & Bloom — Coffee Shop Website
-
-A coffee shop website combining a distinctive brand identity with a structured menu and content presentation.
-
-- Custom visual direction
-- Menu presentation
-- Consistent page styling
-
-`HTML` `CSS` `JavaScript`
-
-[Live Demo](https://malaika-aiman.github.io/web-development-projects/12-BrewAndBloomCoffeeShop/Brew_and_Bloom/index.html) · [Source Code](https://github.com/malaika-aiman/web-development-projects/tree/main/12-BrewAndBloomCoffeeShop/Brew_and_Bloom)
-
----
-
-## Current Focus
-
-- Improving JavaScript proficiency
-- Building responsive web applications
-- Practicing object-oriented programming
-- Strengthening problem-solving skills
-- Exploring modern frontend development
-
-## GitHub
-
-Explore my repositories to see my projects, programming practice and development progress.
-
-[View All Repositories](https://github.com/malaika-aiman?tab=repositories)
-
----
-
-<p align="center">
-  <strong>Malaika Aiman</strong>
-  <br/>
-  <sub>Software Engineering Student · Frontend Development</sub>
-</p>
+</div>
